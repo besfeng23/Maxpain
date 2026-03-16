@@ -3,23 +3,17 @@
 @tailwind utilities;
 
 @layer base {
-  body {
-    @apply bg-background text-text-main antialiased;
-    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  :root {
+    --font-inter: 'Inter', sans-serif;
+    --font-playfair-display: 'Playfair Display', serif;
   }
 
-  /* Premium custom scrollbar */
-  ::-webkit-scrollbar {
-    width: 8px;
+  body {
+    @apply bg-background text-text-main antialiased;
+    font-family: var(--font-inter);
   }
-  ::-webkit-scrollbar-track {
-    background: #000000;
-  }
-  ::-webkit-scrollbar-thumb {
-    background: #333333;
-    border-radius: 4px;
-  }
-  ::-webkit-scrollbar-thumb:hover {
-    background: #555555;
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
   }
 }

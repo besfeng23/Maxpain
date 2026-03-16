@@ -7,25 +7,35 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        background: '#000000', // Pure Apple-style black
-        surface: '#0A0A0A',    // Elevated card backgrounds
-        borderline: 'rgba(255, 255, 255, 0.08)', // Subtle glass borders
-        brand: {
-          primary: '#1A365D', // Your specific deep blue
-          accent: '#E53E3E',  // Your specific crimson/red
-          gold: '#D4AF37',    // Premium badge gold
+        background: '#0F1720',
+        surface: '#111827',
+        primary: '#8C1C1C', // Deep Crimson
+        secondary: '#1C2A39', // Midnight Blue
+        accent: {
+          gold: '#C9A34E',
         },
         text: {
           main: '#EDEDED',
           muted: '#888888',
-        }
+        },
+        border: 'rgba(201, 163, 78, 0.2)',
       },
       fontFamily: {
-        sans: ['var(--font-inter)', 'system-ui', 'sans-serif'], // Sleek, modern tech font
+        sans: ['var(--font-inter)', 'system-ui', 'sans-serif'],
+        serif: ['var(--font-playfair-display)', 'serif'],
       },
       backgroundImage: {
-        'glow-gradient': 'radial-gradient(circle at 50% 0%, rgba(26, 54, 93, 0.4) 0%, rgba(0,0,0,0) 70%)',
-      }
+        'glow-gradient': 'radial-gradient(circle at 50% 0%, rgba(28, 42, 57, 0.4) 0%, rgba(15, 23, 32, 0) 70%)',
+      },
+      keyframes: {
+        scroll: {
+          '0%': { transform: 'translateX(0)' },
+          '100%': { transform: 'translateX(-50%)' },
+        }
+      },
+      animation: {
+        scroll: 'scroll 40s linear infinite',
+      },
     },
   },
   plugins: [],

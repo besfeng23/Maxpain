@@ -1,62 +1,27 @@
-import Image from 'next/image';
-
-const operations = [
-  {
-    title: "Tactical Fleet",
-    desc: "Rapid response patrol vehicles and tactical transport.",
-    image: "/fleet.png", // Image from public folder
-    span: "col-span-1 md:col-span-2",
-  },
-  {
-    title: "Command Center",
-    desc: "24/7 CCTV and live dispatch monitoring.",
-    image: "/command-center.png", // Image from public folder
-    span: "col-span-1",
-  },
-  {
-    title: "Elite Personnel",
-    desc: "Military-trained, rigorously screened security officers.",
-    image: "/guards.png", // Image from public folder
-    span: "col-span-1 md:col-span-3",
-  }
+const clients = [
+  "SM Prime Holdings", "PCSO", "Region 1 Medical Center", "El Shaddai DWXI", "Olivarez College", "Amvel Business Park"
 ];
 
-export default function OperationsGrid() {
+export function TrustBar() {
+  const extendedClients = [...clients, ...clients];
+
   return (
-    <section className="py-24 bg-background relative z-20">
-      <div className="max-w-7xl mx-auto px-6">
-        <h2 className="text-3xl md:text-5xl font-bold tracking-tighter text-text-main mb-12">
-          Operational Readiness
+    <section className="py-12 bg-surface border-y border-border/50">
+      <div className="container mx-auto">
+        <h2 className="text-center text-sm font-semibold text-text-muted tracking-widest uppercase mb-8">
+          Trusted By Premier Philippine Institutions
         </h2>
-        
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-          {operations.map((op, idx) => (
-            <div 
-              key={idx} 
-              className={`relative group rounded-xl overflow-hidden border border-borderline bg-surface min-h-[300px] ${op.span}`}
-            >
-              <div className="absolute inset-0 opacity-40 group-hover:opacity-60 transition-opacity duration-500">
-                <Image 
-                  src={op.image}
-                  alt={op.title}
-                  fill
-                  className="object-cover"
-                />
+        <div className="relative overflow-hidden [mask-image:_linear-gradient(to_right,transparent_0,_black_128px,_black_calc(100%-128px),transparent_100%)]">
+          <div className="flex animate-scroll">
+            {extendedClients.map((client, index) => (
+              <div key={index} className="flex-shrink-0 mx-8 flex items-center justify-center" style={{ minWidth: '200px' }}>
+                <span className="text-2xl font-serif text-text-muted font-medium whitespace-nowrap">{client}</span>
               </div>
-              <div className="absolute inset-0 bg-gradient-to-t from-background via-background/80 to-transparent" />
-              
-              <div className="absolute bottom-0 left-0 p-8">
-                <h3 className="text-xl font-bold text-text-main tracking-tight mb-2">
-                  {op.title}
-                </h3>
-                <p className="text-text-muted text-sm font-light">
-                  {op.desc}
-                </p>
-              </div>
-            </div>
-          ))}
+            ))}
+          </div>
         </div>
       </div>
     </section>
   );
 }
+export default TrustBar;

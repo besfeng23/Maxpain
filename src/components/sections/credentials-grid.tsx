@@ -1,58 +1,27 @@
 import { Badge } from "@/components/ui/badge";
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { CheckCircle2 } from "lucide-react";
 
 const accreditations = [
-  "PNP-SOSIA", "PADPAO", "DOLE (DO. 174)", "PhilGEPS Platinum", "PEZA", "PSIS"
+  "PNP-SOSIA", "PADPAO", "DOLE (DO. 174)", "PhilGEPS Platinum", "PEZA"
 ];
 
-const majorClients = [
-  "SM Prime Holdings", "PCSO", "Region 1 Medical Center", "El Shaddai DWXI", "Olivarez College"
-];
-
-export function CredentialsGrid() {
+export function AccreditationStrip() {
   return (
-    <section id="credentials" className="py-24 bg-secondary/20">
-      <div className="container mx-auto px-6">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-16">
-          
-          <Card className="bg-background/80 border-border/50">
-            <CardHeader>
-              <CardTitle className="font-headline text-accent uppercase tracking-widest text-sm border-b border-border/50 pb-4">
-                Government Accreditation
-              </CardTitle>
-            </CardHeader>
-            <CardContent>
-              <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
-                {accreditations.map((badge, idx) => (
-                  <Badge key={idx} variant="secondary" className="justify-center py-4 text-center font-headline text-foreground font-semibold text-sm rounded-sm bg-muted hover:bg-muted">
-                    {badge}
-                  </Badge>
-                ))}
-              </div>
-            </CardContent>
-          </Card>
-
-          <Card className="bg-background/80 border-border/50">
-            <CardHeader>
-              <CardTitle className="font-headline text-accent uppercase tracking-widest text-sm border-b border-border/50 pb-4">
-                Trusted By Philippine Institutions
-              </CardTitle>
-            </CardHeader>
-            <CardContent>
-              <ul className="space-y-4 pt-2">
-                {majorClients.map((client, idx) => (
-                  <li key={idx} className="flex items-center text-foreground/90 font-body text-lg">
-                    <CheckCircle2 className="w-5 h-5 text-primary mr-4 flex-shrink-0" />
-                    {client}
-                  </li>
-                ))}
-              </ul>
-            </CardContent>
-          </Card>
-
+    <section id="credentials" className="py-20 bg-surface">
+      <div className="container mx-auto px-6 text-center">
+        <h2 className="text-3xl font-bold mb-4">Fully Accredited & Certified</h2>
+        <p className="text-text-muted mb-10 max-w-2xl mx-auto">
+            We operate in full compliance with all government regulations, ensuring our services meet the highest standards of legality and professionalism.
+        </p>
+        <div className="flex flex-wrap items-center justify-center gap-4 md:gap-8">
+          {accreditations.map((name, idx) => (
+            <div key={idx} className="bg-background border border-border/50 rounded-md px-6 py-3">
+                <p className="font-semibold text-text-main text-lg">{name}</p>
+            </div>
+          ))}
         </div>
       </div>
     </section>
   );
 }
+
+export default AccreditationStrip;

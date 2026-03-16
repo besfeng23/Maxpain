@@ -1,10 +1,12 @@
 import type {Metadata} from 'next';
 import './globals.css';
 import { Toaster } from '@/components/ui/toaster';
+import { Header } from '@/components/layout/header';
+import { Footer } from '@/components/layout/footer';
 
 export const metadata: Metadata = {
-  title: "D'Virthus Secure Philippines",
-  description: 'Uncompromising Security for Philippine Enterprises',
+  title: "D'Virthus Security & Investigation Agency Inc.",
+  description: "Professional Security & Investigation Services You Can Trust. Elite security, investigative, and intelligence services across the Philippines.",
 };
 
 export default function RootLayout({
@@ -17,10 +19,13 @@ export default function RootLayout({
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet" />
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&family=Playfair+Display:wght@400;700;900&display=swap" rel="stylesheet" />
+        <link rel="icon" href="/logo.png" type="image/png" />
       </head>
-      <body className="font-body antialiased">
-        {children}
+      <body className="font-sans">
+        <Header />
+        <main className="bg-background">{children}</main>
+        <Footer />
         <Toaster />
       </body>
     </html>
