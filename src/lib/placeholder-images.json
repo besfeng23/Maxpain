@@ -1,3 +1,40 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "logo",
+      "description": "D'Virthus Security Agency Logo",
+      "imageUrl": "https://picsum.photos/seed/logo/180/180",
+      "imageHint": "eagle shield"
+    },
+    {
+      "id": "hero",
+      "description": "D'Virthus guard formation",
+      "imageUrl": "https://picsum.photos/seed/hero/1920/1080",
+      "imageHint": "guard formation"
+    },
+    {
+      "id": "fleet",
+      "description": "D'Virthus patrol fleet",
+      "imageUrl": "https://picsum.photos/seed/fleet/1200/600",
+      "imageHint": "patrol vehicles"
+    },
+    {
+      "id": "service-guard",
+      "description": "A professional security guard on duty",
+      "imageUrl": "https://picsum.photos/seed/guard1/600/400",
+      "imageHint": "security guard"
+    },
+    {
+      "id": "service-command-center",
+      "description": "The 24/7 command and control center",
+      "imageUrl": "https://picsum.photos/seed/cc/600/400",
+      "imageHint": "command center"
+    },
+    {
+      "id": "service-k9",
+      "description": "A K-9 unit with its handler",
+      "imageUrl": "https://picsum.photos/seed/k9/600/400",
+      "imageHint": "security dog"
+    }
+  ]
 }
