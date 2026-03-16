@@ -10,7 +10,7 @@ export function Footer() {
           <div className="lg:col-span-1">
             <Link href="/" className="flex items-center space-x-3 mb-4">
               <Image 
-                src="/logo.png"
+                src="/Logo.PNG"
                 alt="D'Virthus Logo"
                 width={48} 
                 height={48} 

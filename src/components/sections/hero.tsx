@@ -8,7 +8,7 @@ export function Hero() {
       <div className="absolute inset-0 bg-glow-gradient z-0" />
       <div className="absolute top-0 right-0 h-full w-1/2 opacity-5 z-0">
          <Image 
-            src="/logo.png" 
+            src="/Logo.PNG" 
             alt="D'Virthus Security Agency Watermark" 
             fill
             className="object-contain object-center"

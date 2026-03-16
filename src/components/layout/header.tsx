@@ -37,7 +37,7 @@ export function Header() {
       <div className="container flex h-20 items-center">
         <Link href="/" className="mr-6 flex items-center space-x-3">
           <Image 
-            src="/logo.png"
+            src="/Logo.PNG"
             alt="D'Virthus Logo"
             width={48} 
             height={48} 
@@ -77,7 +77,7 @@ export function Header() {
                 <nav className="grid gap-6 text-lg font-medium mt-8">
                   <Link href="/" className="flex items-center gap-2 text-lg font-semibold mb-4">
                      <Image 
-                        src="/logo.png"
+                        src="/Logo.PNG"
                         alt="D'Virthus Logo"
                         width={32} 
                         height={32} 
