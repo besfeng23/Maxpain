@@ -12,6 +12,8 @@ export function Hero() {
             alt="D'Virthus Security Agency Watermark" 
             fill
             className="object-contain object-center"
+            priority
+            sizes="50vw"
           />
       </div>
 

@@ -11,6 +11,7 @@ export function HomepageOperations() {
                 alt="Operational Briefing"
                 fill
                 className="object-cover grayscale"
+                sizes="(max-width: 1024px) 100vw, 50vw"
             />
             <div className="absolute inset-0 bg-primary/30 mix-blend-multiply"></div>
             <div className="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent"></div>
