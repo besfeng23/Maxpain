@@ -18,14 +18,14 @@ export function Hero() {
       </div>
 
       <div className="container relative z-10">
-        <div className="max-w-3xl">
+        <div className="max-w-3xl mx-auto md:mx-0 text-center md:text-left">
           <h1 className="text-5xl md:text-7xl font-black text-text-main leading-tight mb-6">
             Professional Security & <span className="bg-gradient-to-r from-secondary to-primary bg-clip-text text-transparent">Investigation Services</span> You Can Trust
           </h1>
-          <p className="text-lg md:text-xl text-text-muted max-w-2xl font-light mb-10">
+          <p className="text-lg md:text-xl text-text-muted max-w-2xl font-light mb-10 mx-auto md:mx-0">
             Providing elite security, investigative, and intelligence services across the Philippines for over a decade.
           </p>
-          <div className="flex gap-4">
+          <div className="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
             <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-white font-semibold px-10 py-7 text-lg">
                 <Link href="/contact">Request Assessment</Link>
             </Button>
