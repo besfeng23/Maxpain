@@ -1,21 +1,21 @@
-import { Badge } from "@/components/ui/badge";
+import { ShieldCheck } from "lucide-react";
 
 const accreditations = [
-  "PNP-SOSIA", "PADPAO", "DOLE (DO. 174)", "PhilGEPS Platinum", "PEZA"
+  "PNP-SOSIA", "PADPAO", "PhilGEPS Platinum", "PEZA"
 ];
 
-export function AccreditationStrip() {
+export function AccreditationBanner() {
   return (
-    <section id="credentials" className="py-20 bg-surface">
-      <div className="container mx-auto px-6 text-center">
-        <h2 className="text-3xl font-bold mb-4">Fully Accredited & Certified</h2>
-        <p className="text-text-muted mb-10 max-w-2xl mx-auto">
-            We operate in full compliance with all government regulations, ensuring our services meet the highest standards of legality and professionalism.
-        </p>
-        <div className="flex flex-wrap items-center justify-center gap-4 md:gap-8">
-          {accreditations.map((name, idx) => (
-            <div key={idx} className="bg-background border border-border/50 rounded-md px-6 py-3">
-                <p className="font-semibold text-text-main text-lg">{name}</p>
+    <section id="credentials" className="py-12 bg-surface border-y border-border/50">
+      <div className="container mx-auto px-6">
+        <h2 className="text-center text-sm font-semibold text-text-muted tracking-widest uppercase mb-6">
+          Certified & Fully Compliant
+        </h2>
+        <div className="flex flex-wrap items-center justify-center gap-x-8 gap-y-4 md:gap-x-12">
+          {accreditations.map((name) => (
+            <div key={name} className="flex items-center gap-2">
+                <ShieldCheck className="w-5 h-5 text-accent-gold" />
+                <p className="font-semibold text-text-main text-base md:text-lg">{name}</p>
             </div>
           ))}
         </div>
@@ -24,4 +24,4 @@ export function AccreditationStrip() {
   );
 }
 
-export default AccreditationStrip;
+export default AccreditationBanner;
