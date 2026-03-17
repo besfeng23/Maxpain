@@ -6,7 +6,7 @@ export function Hero() {
   return (
     <section className="relative w-full h-[90vh] min-h-[700px] flex items-center bg-background">
       <div className="absolute inset-0 bg-glow-gradient z-0" />
-      <div className="absolute top-0 right-0 h-full w-1/2 opacity-5 z-0">
+      <div className="absolute top-0 right-0 h-full w-1/2 opacity-10 z-0">
          <Image 
             src="/Logo.PNG" 
             alt="D'Virthus Security Agency Watermark" 
