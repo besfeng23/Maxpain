@@ -7,25 +7,25 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        background: '#0F1720',
-        surface: '#111827',
-        primary: '#CE1126', // Philippines Red
-        secondary: '#0038A8', // Philippines Blue
+        background: '#001D40', // Deep Navy Blue
+        surface: '#002A5C', // Richer Blue for surfaces
+        primary: '#CE1126', // Official Flag Red
+        secondary: '#0038A8', // Official Flag Blue
         accent: {
-          gold: '#FCD116', // Philippines Yellow
+          gold: '#FCD116', // Official Flag Gold
         },
         text: {
-          main: '#EDEDED',
-          muted: '#888888',
+          main: '#FFFFFF', // Pure White for contrast
+          muted: '#C5D2E3', // Light cool grey
         },
-        border: 'rgba(252, 209, 22, 0.2)',
+        border: 'rgba(252, 209, 22, 0.3)', // Gold border
       },
       fontFamily: {
         sans: ['var(--font-inter)', 'system-ui', 'sans-serif'],
         serif: ['var(--font-playfair-display)', 'serif'],
       },
       backgroundImage: {
-        'glow-gradient': 'radial-gradient(circle at 50% 0%, rgba(0, 56, 168, 0.4) 0%, rgba(15, 23, 32, 0) 70%)',
+        'glow-gradient': 'radial-gradient(ellipse at 50% -20%, rgba(0, 56, 168, 0.6) 0%, rgba(206, 17, 38, 0.4) 50%, rgba(0, 29, 64, 0) 80%)',
       },
       keyframes: {
         scroll: {
