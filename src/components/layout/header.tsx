@@ -34,16 +34,16 @@ export function Header() {
       "sticky top-0 z-50 w-full transition-all duration-300",
       isScrolled ? "border-b border-border/50 bg-background/80 backdrop-blur-lg" : "border-b border-transparent"
     )}>
-      <div className="container flex h-20 items-center">
-        <Link href="/" className="mr-6 flex items-center space-x-3">
+      <div className="container flex h-24 items-center">
+        <Link href="/" className="mr-6 flex items-center space-x-4">
           <Image 
             src="/Logo.PNG"
             alt="D'Virthus Logo"
-            width={48} 
-            height={48} 
+            width={60} 
+            height={60} 
             className="rounded-full"
           />
-          <span className="hidden font-serif text-xl font-bold text-text-main sm:inline-block">
+          <span className="hidden font-serif text-2xl font-bold text-text-main sm:inline-block">
             D'Virthus
           </span>
         </Link>
@@ -79,8 +79,8 @@ export function Header() {
                      <Image 
                         src="/Logo.PNG"
                         alt="D'Virthus Logo"
-                        width={32} 
-                        height={32} 
+                        width={40} 
+                        height={40} 
                         className="rounded-full"
                       />
                     <span className="font-serif">D'Virthus</span>
