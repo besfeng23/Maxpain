@@ -7,10 +7,10 @@ export function HomepageOperations() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           <div className="relative aspect-video lg:aspect-auto lg:h-[500px] rounded-lg overflow-hidden">
              <Image 
-                src="/briefing.jpg"
-                alt="Operational Briefing"
+                src="/77.JPG"
+                alt="D'Virthus Security Operation"
                 fill
-                className="object-cover grayscale"
+                className="object-cover"
                 sizes="(max-width: 1024px) 100vw, 50vw"
             />
             <div className="absolute inset-0 bg-primary/30 mix-blend-multiply"></div>
