@@ -34,13 +34,13 @@ export function Header() {
       "sticky top-0 z-50 w-full transition-all duration-300",
       isScrolled ? "border-b border-border/50 bg-background/80 backdrop-blur-lg" : "border-b border-transparent"
     )}>
-      <div className="container flex h-24 items-center">
+      <div className="container flex h-28 items-center">
         <Link href="/" className="mr-6 flex items-center space-x-4">
           <Image 
             src="/Logo.PNG"
             alt="D'Virthus Logo"
-            width={60} 
-            height={60} 
+            width={80} 
+            height={80} 
             className="rounded-full"
           />
           <span className="hidden font-serif text-2xl font-bold text-text-main sm:inline-block">
