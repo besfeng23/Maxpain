@@ -15,8 +15,8 @@ const config: Config = {
           gold: '#D4AF37',      // Muted Gold from logo helmet
         },
         text: {
-          main: '#1F2937',      // Dark, readable gray for main text (e.g., gray-800)
-          muted: '#6B7280',      // A standard muted gray for secondary text (e.g., gray-500)
+          main: '#1C2A39',      // Authoritative navy blue for main text
+          muted: '#6B7280',      // A standard muted gray for secondary text
         },
         border: 'rgba(31, 41, 55, 0.1)', // Light, subtle border for the new theme
       },
