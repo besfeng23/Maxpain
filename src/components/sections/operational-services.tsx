@@ -58,7 +58,7 @@ export function HomepageServices() {
           </div>
            <div className="relative min-h-[500px] rounded-lg overflow-hidden order-first lg:order-last">
               <Image
-                src="/radio.jpg"
+                src="/77.JPG"
                 alt="Tactical Radio Communications"
                 fill
                 className="object-cover"
