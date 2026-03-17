@@ -10,7 +10,6 @@
 
   body {
     @apply bg-background text-text-main antialiased;
-    font-family: var(--font-inter);
   }
 
   h1, h2, h3, h4, h5, h6 {
