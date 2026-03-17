@@ -58,8 +58,8 @@ export function HomepageServices() {
           </div>
            <div className="relative min-h-[500px] rounded-lg overflow-hidden order-first lg:order-last">
               <Image
-                src="/77.JPG"
-                alt="Tactical Radio Communications"
+                src="/22.JPG"
+                alt="D'Virthus Security Operation"
                 fill
                 className="object-cover"
                 sizes="(max-width: 1024px) 100vw, 50vw"
