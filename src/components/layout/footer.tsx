@@ -6,8 +6,8 @@ export function Footer() {
   return (
     <footer className="border-t border-border/50 bg-surface">
       <div className="container py-12">
-        <div className="grid grid-cols-1 lg:grid-cols-4 gap-8">
-          <div className="lg:col-span-1">
+        <div className="grid grid-cols-1 lg:grid-cols-4 gap-12 text-center md:text-left">
+          <div className="lg:col-span-1 flex flex-col items-center md:items-start">
             <Link href="/" className="flex items-center space-x-3 mb-4">
               <Image 
                 src="/Logo.PNG"
@@ -38,15 +38,15 @@ export function Footer() {
               <div>
                 <h3 className="font-serif text-lg text-accent-gold mb-4">Contact Info</h3>
                 <ul className="space-y-3 text-sm">
-                  <li className="flex items-start gap-3">
+                  <li className="flex items-start gap-3 justify-center md:justify-start">
                     <MapPin className="w-4 h-4 text-accent-gold mt-1 flex-shrink-0" />
                     <span className="text-text-muted">#167 East 1st St., Angela Village, Talon 4, Las Piñas City</span>
                   </li>
-                  <li className="flex items-start gap-3">
+                  <li className="flex items-start gap-3 justify-center md:justify-start">
                     <Phone className="w-4 h-4 text-accent-gold mt-1 flex-shrink-0" />
                     <span className="text-text-muted">(02) 8518-0865</span>
                   </li>
-                  <li className="flex items-start gap-3">
+                  <li className="flex items-start gap-3 justify-center md:justify-start">
                     <Mail className="w-4 h-4 text-accent-gold mt-1 flex-shrink-0" />
                     <a href="mailto:info@dvirthus.com" className="text-text-muted hover:text-text-main">info@dvirthus.com</a>
                   </li>
