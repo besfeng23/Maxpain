@@ -3,6 +3,7 @@ import './globals.css';
 import { Toaster } from '@/components/ui/toaster';
 import { Header } from '@/components/layout/header';
 import { Footer } from '@/components/layout/footer';
+import { AnnouncementBar } from '@/components/layout/announcement-bar';
 
 export const metadata: Metadata = {
   title: "D'Virthus Security & Investigation Agency Inc.",
@@ -23,6 +24,7 @@ export default function RootLayout({
         <link rel="icon" href="/Logo.PNG" type="image/png" />
       </head>
       <body className="font-sans">
+        <AnnouncementBar />
         <Header />
         <main className="bg-background">{children}</main>
         <Footer />
